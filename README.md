@@ -103,4 +103,8 @@ _(Note: If you run this from the Developer Command Prompt, you don't need the fu
 
 ---
 
+## Game file
+
+`Minesweeper.zip` contains the original Windows XP game (version 5.1.2600.0), which belongs to Microsoft. It is included only for testing. The MIT license covers only the code in this repository.
+
 _This project was created strictly for educational purposes to demonstrate Windows API usage, Memory Management, DLL Injection, and x86 Assembly._
